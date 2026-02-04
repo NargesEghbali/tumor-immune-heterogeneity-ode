@@ -24,7 +24,7 @@ two tumor subtypes (**T1** wild-type, **T2** mutant) and two effector subtypes (
 
 ## 1) Problem statement (baseline model)
 
-![ODE model interaction diagram](images\equations.png)
+![ODE model interaction diagram](equations.png)
 
 *Figure: Interaction schematic of the ODE tumor–immune model (T1, T2, E1, E2).*
 **Key assumptions**
@@ -51,7 +51,7 @@ two tumor subtypes (**T1** wild-type, **T2** mutant) and two effector subtypes (
 
 We replace exponential growth with logistic growth and add asymmetric competition:
 
-![Improved tumor growth equations](images\Competitive.png)
+![Improved tumor growth equations](Competitive.png)
 
 ## 4) Task 3 — Why Michaelis–Menten recruitment?
 
@@ -70,7 +70,7 @@ Total tumor volume: `T(t) = T1(t) + T2(t)`
 - The model generates a **dormancy** phase followed by **escape** (rapid growth).
 
 **[PLACEHOLDER: insert total tumor plot]**
-![total tumor plot](images\totaltumorvolume.png)
+![total tumor plot](totaltumorvolume.png)
 
 **Dormancy sensitivity (local):** high sensitivity parameters were:
 - `g1, K1, a11, d1, e1, r1, E1(0)`
